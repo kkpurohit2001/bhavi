@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy birthday, Bhavi</title>
+<meta name="claude:search" content="A birthday greeting website for Bhavi. You open an envelope, then scroll through photos, a friendship story, letters to open, a jar of wishes and a cake with candles to blow out. Rani pink, marigold and emerald, with a flower garland on top.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#b30d4c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23b30d4c' d='M16 29C4 20 2 14 2 10a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 4-2 10-14 19z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Kalam:wght@400;700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- The envelope she sees first -->
+<div id="gate" role="dialog" aria-modal="true" aria-label="A birthday envelope">
+  <button id="open" type="button">
+    <span class="env" aria-hidden="true">
+      <span class="slip">Happy birthday!</span>
+      <svg viewBox="0 0 320 210">
+        <path fill="#c9155a" d="M0 0h320v210H0z"/>
+        <path fill="#a50b45" d="M0 0l128 116L0 210zM320 0L192 116l128 94z"/>
+        <path fill="#d92a6d" d="M0 210l138-104q22-16 44 0l138 104z"/>
+      </svg>
+      <svg class="flap" viewBox="0 0 320 130"><path fill="#e8437f" d="M0 0h320L178 120q-18 14-36 0z"/></svg>
+      <svg class="seal" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#ffb01f"/><circle cx="32" cy="32" r="23" fill="#ff9a1f"/><path fill="#fff3d6" d="M32 47C18 37 17 31 17 27a7.600 7.600 0 0 1 15-2 7.600 7.600 0 0 1 15 2c0 4-1 10-15 20z"/></svg>
+    </span>
+    <span class="to">For my Cutu</span>
+    <span class="tap">Tap to open (sound on)</span>
+  </button>
+</div>
+
+<button id="music" type="button" aria-pressed="false">Play music</button>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="say">
+      <h1>Happy birthday, Bhavi</h1>
+      <p>Today the whole world is celebrating a new year. I am celebrating something better: the day you were born.</p>
+      <p class="hand">Even the calendar starts with you, bachu.</p>
+      <a class="btn" href="#story">See your surprise</a>
+    </div>
+    <img class="arch" src="photos/ghat.jpg" width="640" height="800" alt="Bhavi smiling in a pink saree on stone steps under a blue sky">
+  </div>
+</header>
+
+<main>
+<section id="story" class="pink">
+  <div class="wrap">
+    <h2>From a misunderstanding to my favourite person</h2>
+    <ol class="steps">
+      <li><img src="photos/temple.jpg" loading="lazy" alt="Bhavi laughing with a hand in her hair beside carved stone walls">
+        <h3>It began all wrong</h3>
+        <p>About two years ago, a misunderstanding made us talk. It is the best mistake that ever happened to me.</p></li>
+      <li><img src="photos/dupatta.jpg" loading="lazy" alt="Bhavi hiding her face behind a red dupatta">
+        <h3>Then we fought. A lot.</h3>
+        <p>So many fights, and still one of us always came back with a message. Losing you was never an option.</p></li>
+      <li><img src="photos/panda.jpg" loading="lazy" alt="Bhavi wearing an earbud and a panda T-shirt">
+        <h3>One and a half years for one call</h3>
+        <p>That is how long we took to hear each other's voice. It was worth every single day of waiting.</p></li>
+      <li><img src="photos/cafe.jpg" loading="lazy" alt="Bhavi sitting at an outdoor café in white">
+        <h3>Now we talk every day</h3>
+        <p>And a day without your voice feels like a day that forgot to finish.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="gold">
+  <div class="wrap">
+    <h2>One girl, four names</h2>
+    <ul class="names">
+      <li><img src="photos/jhumka.jpg" loading="lazy" alt="Bhavi in a green silk saree and gold jhumkas"><h3>Bhavini</h3><p>For the world. The graceful one everybody notices.</p></li>
+      <li><img src="photos/green-smile.jpg" loading="lazy" alt="Bhavi smiling in a green and gold saree"><h3>Bhavi</h3><p>For me, on normal days. My friend who knows everything.</p></li>
+      <li><img src="photos/hearts.jpg" loading="lazy" alt="Bhavi tilting her head with little hearts drawn on her face"><h3>Cutu</h3><p>Because you are the cutest girl I know. This photo is the proof.</p></li>
+      <li><img src="photos/moons-laugh.jpg" loading="lazy" alt="Bhavi grinning with little yellow moons on her face"><h3>Bachu</h3><p>For when you are stubborn, sleepy or silly. So, most of the time.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="green">
+  <div class="wrap duo">
+    <img class="arch" src="photos/green-pose.jpg" loading="lazy" alt="Bhavi posing in a deep green silk saree">
+    <div>
+      <h2>I didn't think a girl like you could exist</h2>
+      <ul class="why">
+        <li><b>You are so intelligent.</b> You understand things, and people, faster than anyone I know.</li>
+        <li><b>You are so talented.</b> I keep thinking I know everything you can do, and then you surprise me.</li>
+        <li><b>You arrive when I am low.</b> I don't even have to explain. We talk for a while and I feel good again.</li>
+        <li><b>You are the closest to me.</b> Nobody else has ever come this near. Only you.</li>
+        <li><b>You are the cutest.</b> This is not an opinion. The matter is closed.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="pink">
+  <div class="wrap">
+    <div class="row"><h2>Photos I could look at all day</h2>
+      <div class="nav"><button type="button" id="prev" aria-label="Previous photo">←</button><button type="button" id="next" aria-label="Next photo">→</button></div></div>
+  </div>
+  <div id="reel" class="reel" tabindex="0" role="region" aria-label="Photos of Bhavi">
+    <figure><img src="photos/red-saree.jpg" loading="lazy" alt="Bhavi in a red saree with one hand raised"><figcaption>Red was a good colour. You made it a great one.</figcaption></figure>
+    <figure><img src="photos/laughing.jpg" loading="lazy" alt="Bhavi laughing and looking down in a white kurta"><figcaption>This laugh. Please never stop doing this.</figcaption></figure>
+    <figure><img src="photos/sunlight.jpg" loading="lazy" alt="Bhavi raising her hand to the sunlight in a maroon saree"><figcaption>The sun came out to see who was shining more.</figcaption></figure>
+    <figure><img src="photos/moons.jpg" loading="lazy" alt="Bhavi with eyes closed and small yellow moons on her face"><figcaption>All these moons, and I still look at you.</figcaption></figure>
+    <figure><img src="photos/shy.jpg" loading="lazy" alt="Bhavi looking down shyly in a green saree"><figcaption>Shy Bhavi. Very rare. Very dangerous for my heart.</figcaption></figure>
+    <figure><img src="photos/temple-wide.jpg" loading="lazy" alt="Bhavi standing in front of tall carved walls"><figcaption>Hundreds of carvings, and one real masterpiece.</figcaption></figure>
+    <figure><video src="photos/clip-1.mp4" controls playsinline preload="metadata" aria-label="Video of Bhavi in a pale green dress"></video><figcaption>Press play. I have, many times.</figcaption></figure>
+    <figure><video src="photos/clip-2.mp4" controls playsinline preload="metadata" aria-label="Black and white video of Bhavi with yellow flowers"></video><figcaption>Even in black and white, you are colourful.</figcaption></figure>
+  </div>
+</section>
+
+<section class="rani">
+  <div class="wrap">
+    <h2>Letters for whenever you need me</h2>
+    <p>Keep this page. Come back and open one on the right day.</p>
+    <div id="letters" class="letters"></div>
+  </div>
+</section>
+
+<section class="gold">
+  <div class="wrap duo">
+    <button id="jar" type="button" aria-label="Take a wish from the jar">
+      <svg viewBox="0 0 300 340" aria-hidden="true">
+        <ellipse cx="150" cy="322" rx="112" ry="12" fill="#e08c00"/>
+        <path fill="#fff6e3" d="M62 74h176q34 26 34 70v132q0 44-44 44H72q-44 0-44-44V144q0-44 34-70z"/>
+        <g id="notes"></g>
+        <path fill="#fff" opacity=".7" d="M46 150q0-34 20-52 6 4 2 12-10 18-10 42v96q0 10-6 10t-6-10z"/>
+        <rect x="52" y="34" width="196" height="44" rx="12" fill="#b30d4c"/><path fill="#8d0739" d="M52 60h196v6q0 12-12 12H64q-12 0-12-12z"/>
+        <path fill="#0b4a36" d="M150 82c-34-26-52-16-46 2s30 12 46-2c16 14 40 16 46-2s-12-28-46-2z"/>
+      </svg>
+    </button>
+    <div>
+      <h2>A jar full of birthday wishes</h2>
+      <p id="wish" class="paper" aria-live="polite">May this year be as kind to you as you have been to me.</p>
+      <button id="pick" class="btn" type="button">Take another wish</button>
+      <p id="count">Wish 1 of 20</p>
+    </div>
+  </div>
+</section>
+
+<section class="night">
+  <div class="wrap duo">
+    <img class="arch" src="photos/diya.jpg" loading="lazy" alt="Bhavi's face lit by the diya in her hands">
+    <div class="party">
+      <h2 id="cakeTitle">Close your eyes and make a wish</h2>
+      <p id="cakeText" aria-live="polite">Then tap each candle to blow it out.</p>
+      <div class="cake">
+        <div id="candles"></div>
+        <svg viewBox="0 0 400 220" aria-hidden="true">
+          <ellipse cx="200" cy="204" rx="196" ry="14" fill="#ffb01f"/>
+          <path fill="#e8437f" d="M40 98h320v90q0 14-14 14H54q-14 0-14-14z"/>
+          <path fill="#c9155a" d="M290 98h70v90q0 14-14 14h-56z"/>
+          <path fill="#fff3d6" d="M40 98h320v20q0 14-16 14t-16-14q0 26-18 26t-18-26q0 12-15 12t-15-12q0 32-19 32t-19-32q0 14-16 14t-16-14q0 28-18 28t-18-28q0 12-15 12t-15-12q0 24-14 24T40 120z"/>
+          <path fill="#ffc9da" d="M84 20h232v80H84z"/><path fill="#f7a6c1" d="M262 20h54v80h-54z"/>
+          <path fill="#fff" d="M84 8q0-6 8-6h216q8 0 8 6v22q0 12-13 12t-13-12q0 22-16 22t-16-22q0 10-14 10t-14-10q0 26-17 26t-17-26q0 12-15 12t-15-12q0 20-15 20t-15-20q0 12-17 12T84 34z"/>
+          <text x="194" y="88" text-anchor="middle" fill="#b30d4c" font-family="Kalam,cursive" font-weight="700" font-size="27">Cutu</text>
+          <g fill="#ffb01f"><circle cx="70" cy="172" r="8"/><circle cx="122" cy="182" r="8"/><circle cx="174" cy="172" r="8"/><circle cx="226" cy="182" r="8"/><circle cx="278" cy="172" r="8"/><circle cx="330" cy="182" r="8"/></g>
+        </svg>
+      </div>
+      <button id="again" class="btn" type="button" hidden>Light them again</button>
+    </div>
+  </div>
+</section>
+
+<section class="pink">
+  <div class="wrap duo last">
+    <article class="paper letter">
+      <h2>Dear Bhavi,</h2>
+      <p>If someone had told me two years ago that a small misunderstanding would bring me the most special person in my life, I would have laughed.</p>
+      <p>We have fought so many times, and every time we found our way back. I think that says more about us than any easy friendship could.</p>
+      <p>You come to me in my worst moments and somehow, just by talking, you make them lighter. I don't know if I have ever thanked you properly. So, thank you. For the calls, for the patience, for being you.</p>
+      <p>There are some feelings I still don't have the right words for. For today, just know this: you are very, very special to me, and I am so happy you were born.</p>
+      <p>Stay happy, stay stubborn, stay my cutu. Happy birthday, bachu.</p>
+      <p class="sign">Yours,<br>the one who calls you Cutu</p>
+    </article>
+    <img class="arch" src="photos/big-smile.jpg" loading="lazy" alt="Bhavi smiling brightly with her cheek on her hand">
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Made for one girl only.</p><button id="fire" class="btn" type="button">One more firework</button></div></footer>
+
+<dialog id="note" aria-labelledby="noteTitle"><div class="paper"><h2 id="noteTitle"></h2><p id="noteText"></p><button id="shut" class="btn" type="button">Fold it back</button></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
